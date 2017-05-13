@@ -3,6 +3,9 @@
 Google検索に入力すると計算できる機能をイメージして作成しました。
 メモ機能を搭載し、計算しながらメモを取ることもできます。
 
+GooglePlay、Amazon Androidアプリストア上で公開中です。
+https://play.google.com/store/apps/details?id=com.wrongwrong.scriptcalculator
+
 # 主な機能
 　演算子としては、+, -, *, / といった四則演算の他に、階乗を計算する ! 演算子、剰余を計算する % 演算子、順列・組み合わせを計算する P, C演算子が利用できます。
 
